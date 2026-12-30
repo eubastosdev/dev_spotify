@@ -1,77 +1,62 @@
-# Devplayer - Spotify
+[Português](README.md) · **English**
 
-A Spotify-inspired interface clone built with HTML, CSS, and vanilla JavaScript. The project includes a top bar, a sidebar library, artist and album grids, and a promotional banner.
+# Devplayer
 
-## Features
+A visual clone of the Spotify home page, built with HTML, CSS and plain JavaScript to practice layout and DOM manipulation. The interface is in Portuguese.
 
-- Spotify-inspired interface
-- Top bar with search and navigation
-- Sidebar with library, playlists, and podcasts
-- Dynamically rendered popular artists
-- Dynamically rendered popular albums
-- Fixed Premium promotion banner
-- Local images and Font Awesome icons
+**Live:** [eubastosdev.github.io/dev_spotify](https://eubastosdev.github.io/dev_spotify/)
 
-## Technologies
+## What is on the page
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome
-- Google Fonts
+- Top bar with search, links and account buttons
+- Sidebar with library, playlists and podcasts
+- Popular artist and album grids, rendered with JavaScript
+- Fixed Premium banner
+
+It is the interface only: the search, links and buttons are for show, and no music is played.
+
+## Tech stack
+
+HTML5 · CSS3 (Grid and Flexbox) · JavaScript · Font Awesome · Google Fonts
+
+## Getting started
+
+There is nothing to install. Clone the repository and open `index.html` in your browser:
+
+```bash
+git clone https://github.com/eubastosdev/dev_spotify.git
+```
+
+The icons and font come from external services, so they need an internet connection.
 
 ## Project structure
 
 ```text
-dev_spotify/
-|-- index.html
-|-- assets/
-|   `-- img/
-|       |-- artist-*.webp
-|       `-- album-*.webp
-|-- css/
-|   `-- style.css
-|-- scripts/
-|   `-- script.js
-|-- README.md
-`-- README.en.md
+index.html          Page structure
+css/style.css       Styles
+scripts/script.js   Data and card rendering
+assets/img/         Artist photos and album covers
 ```
 
-## Getting started
+## Adding an artist or album
 
-The project does not require dependency installation or a build process.
+Put the image in `assets/img/` and add an item to `artistsData` or `albumsData` in `scripts/script.js`:
 
-### Option 1: Open directly
-
-Open `index.html` in a web browser.
-
-### Option 2: Run a local server
-
-From the project root, start an HTTP server. For example, using Python:
-
-```bash
-python -m http.server 5500
+```js
+{ name: "Artist name", image: "./assets/img/artist-name.webp" }
 ```
 
-Then open:
+The card shows up in the grid automatically, with the image's alternative text already filled in.
 
-```text
-http://localhost:5500
-```
+## Next steps
 
-## Customization
+- [ ] Adapt the page to phones (the layout is currently designed for large screens)
+- [ ] Make the search filter the cards
 
-The data displayed in the grids is defined in `scripts/script.js`.
+## Disclaimer
 
-- Artists: edit the `artistsData` array
-- Albums: edit the `albumsData` array
-- Styles: edit `css/style.css`
-- Page structure: edit `index.html`
+This is a study project with no affiliation with Spotify. The brand, photos and covers belong to their respective owners.
 
-Images can be added to `assets/img/` and referenced through the corresponding paths in JavaScript.
+## Author
 
-## Notes
-
-- This project is a static interface and does not use the official Spotify API.
-- Buttons and links are representative and do not perform authentication, search, playback, or registration actions.
-- The project loads Google Fonts and Font Awesome through CDNs, so an internet connection is required for those resources.
+**Luiz** · [GitHub](https://github.com/eubastosdev) · [LinkedIn](https://www.linkedin.com/in/luiz-pereira-3803a4335)

@@ -1,76 +1,62 @@
-# Devplayer - Spotify
+**Português** · [English](README-en.md)
 
-Clone visual da interface do Spotify desenvolvido com HTML, CSS e JavaScript puro. O projeto apresenta uma barra superior, biblioteca lateral, grades de artistas e álbuns e um banner promocional.
+# Devplayer
 
-## Funcionalidades
+Clone visual da página inicial do Spotify, feito com HTML, CSS e JavaScript puro para praticar layout e manipulação do DOM.
 
-- Interface inspirada no Spotify
-- Barra superior com busca e navegação
-- Menu lateral com biblioteca, playlists e podcasts
-- Listagem dinâmica de artistas populares
-- Listagem dinâmica de álbuns populares
-- Banner fixo de promoção do plano Premium
-- Layout com imagens locais e icones do Font Awesome
+**No ar:** [eubastosdev.github.io/dev_spotify](https://eubastosdev.github.io/dev_spotify/)
 
-## Tecnologias utilizadas
+## O que tem na página
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome
-- Google Fonts
+- Barra superior com busca, links e botões de conta
+- Barra lateral com biblioteca, playlists e podcasts
+- Grades de artistas e álbuns populares, montadas pelo JavaScript
+- Banner fixo do plano Premium
 
-## Estrutura do projeto
+É só a interface: a busca, os links e os botões são demonstrativos, e nenhuma música é reproduzida.
 
-```text
-dev_spotify/
-|-- index.html
-|-- assets/
-|   `-- img/
-|       |-- artist-*.webp
-|       `-- album-*.webp
-|-- css/
-|   `-- style.css
-|-- scripts/
-|   `-- script.js
-`-- README.md
-```
+## Tecnologias
+
+HTML5 · CSS3 (Grid e Flexbox) · JavaScript · Font Awesome · Google Fonts
 
 ## Como executar
 
-O projeto não exige instalação de dependências ou processo de build.
-
-### Opcao 1: abrir diretamente
-
-Abra o arquivo `index.html` no navegador.
-
-### Opcao 2: servir localmente
-
-Na raiz do projeto, execute um servidor HTTP. Por exemplo, com Python:
+Não há nada para instalar. Clone o repositório e abra o `index.html` no navegador:
 
 ```bash
-python -m http.server 5500
+git clone https://github.com/eubastosdev/dev_spotify.git
 ```
 
-Depois, acesse:
+Os ícones e a fonte vêm de serviços externos, então precisam de internet para aparecer.
+
+## Estrutura
 
 ```text
-http://localhost:5500
+index.html          Estrutura da página
+css/style.css       Estilos
+scripts/script.js   Dados e montagem dos cartões
+assets/img/         Fotos dos artistas e capas dos álbuns
 ```
 
-## Personalizacao
+## Como adicionar um artista ou álbum
 
-Os dados exibidos nas grades sao definidos em `scripts/script.js`.
+Coloque a imagem em `assets/img/` e inclua um item em `artistsData` ou `albumsData`, no arquivo `scripts/script.js`:
 
-- Artistas: altere o array `artistsData`
-- Álbuns: altere o array `albumsData`
-- Estilos: edite `css/style.css`
-- Estrutura da pagina: edite `index.html`
+```js
+{ name: "Nome do artista", image: "./assets/img/artist-nome.webp" }
+```
 
-As imagens podem ser adicionadas em `assets/img/` e referenciadas pelos caminhos correspondentes no JavaScript.
+O cartão aparece na grade automaticamente, com o texto alternativo da imagem já preenchido.
 
-## Observacoes
+## Próximos passos
 
-- Este projeto é uma interface estática e não utiliza a API oficial do Spotify.
-- Os botões e links são representativos e não realizam autenticação, busca, reprodução ou cadastro.
-- O projeto utiliza fontes externas do Google Fonts e o Font Awesome por CDN, portanto esses recursos exigem conexão com a internet.
+- [ ] Adaptar a página a celulares (hoje o layout foi pensado para telas grandes)
+- [ ] Fazer a busca filtrar os cartões
+
+## Aviso
+
+Projeto de estudo, sem vínculo com o Spotify. A marca, as fotos e as capas pertencem aos respectivos donos.
+
+## Autor
+
+**Luiz** · [GitHub](https://github.com/eubastosdev) · [LinkedIn](https://www.linkedin.com/in/luiz-pereira-3803a4335)
