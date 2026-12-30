@@ -12,6 +12,7 @@ A visual clone of the Spotify home page, built with HTML, CSS and plain JavaScri
 - Sidebar with library, playlists and podcasts
 - Popular artist and album grids, rendered with JavaScript
 - Fixed Premium banner
+- Layout adapted to tablets and phones
 
 It is the interface only: the search, links and buttons are for show, and no music is played.
 
@@ -50,7 +51,6 @@ The card shows up in the grid automatically, with the image's alternative text a
 
 ## Next steps
 
-- [ ] Adapt the page to phones (the layout is currently designed for large screens)
 - [ ] Make the search filter the cards
 
 ## Disclaimer

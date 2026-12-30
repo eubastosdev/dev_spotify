@@ -295,3 +295,79 @@ main {
     flex-shrink: 0;
     white-space: nowrap;
 }
+
+/* Tablets e celulares: uma coluna, com a biblioteca depois do conteúdo. */
+@media (max-width: 1100px) {
+    .top-bar {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+    }
+
+    .top-bar-center,
+    .search-bar,
+    .search-bar input {
+        min-width: 0;
+    }
+
+    .search-bar {
+        flex: 1 1 auto;
+    }
+
+    .top-bar-links a,
+    .top-bar-divider,
+    .signup-button {
+        display: none;
+    }
+
+    .container {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 120px;
+    }
+
+    .sidebar {
+        order: 2;
+        width: auto;
+        padding: 24px;
+        border-radius: 8px;
+    }
+
+    main {
+        overflow-y: visible;
+        padding: 8px;
+    }
+
+    .content {
+        padding: 16px 8px;
+    }
+
+    .banner {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .artists-grid,
+    .albums-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .artist-card,
+    .album-card {
+        padding: 10px;
+    }
+
+    .artist-card h3,
+    .album-card h3 {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .browse-button {
+        display: none;
+    }
+
+    .login-button {
+        padding: 10px 16px;
+    }
+}

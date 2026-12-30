@@ -12,6 +12,7 @@ Clone visual da página inicial do Spotify, feito com HTML, CSS e JavaScript pur
 - Barra lateral com biblioteca, playlists e podcasts
 - Grades de artistas e álbuns populares, montadas pelo JavaScript
 - Banner fixo do plano Premium
+- Layout adaptado a tablets e celulares
 
 É só a interface: a busca, os links e os botões são demonstrativos, e nenhuma música é reproduzida.
 
@@ -50,7 +51,6 @@ O cartão aparece na grade automaticamente, com o texto alternativo da imagem j�
 
 ## Próximos passos
 
-- [ ] Adaptar a página a celulares (hoje o layout foi pensado para telas grandes)
 - [ ] Fazer a busca filtrar os cartões
 
 ## Aviso
